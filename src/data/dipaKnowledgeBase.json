@@ -1,6 +1,6 @@
 {
-  "version": "2026-09-27.closed-world-grounding",
-  "updatedAt": "2026-10-07T09:51:30.128Z",
+  "version": "2026-11-30.level-project",
+  "updatedAt": "2026-11-30T12:00:00.000Z",
   "chunks": [
     {
       "id": "deepak-profile-overview",
@@ -190,6 +190,13 @@
       "category": "AI Builds",
       "title": "Dīpa: In-Memory Vectorless RAG Portfolio Assistant",
       "chunk": "Dīpa is the AI assistant running directly on Deepak's portfolio website. It uses an in-memory vectorless RAG architecture: build-time dense vector generation using gemini-embedding-2-preview (512-dim), in-memory exact cosine similarity ranking on server startup (zero hosted vector database latency or cost), a strict 0.68 confidence threshold for honest abstention, and constrained synthesis via gemini-3.1-flash-lite strictly citing retrieved source chunks without external hallucinations."
+    },
+    {
+      "id": "ai-build-level",
+      "source": "AI Systems I Built — Level",
+      "category": "AI Builds",
+      "title": "Level: Procurement AI Project (Live)",
+      "chunk": "Level is a procurement AI project Deepak built and shipped; it is live at level-by-deepak.vercel.app. It reads supplier quotes in any format (spreadsheets, PDFs, Word files, phone photos and one-line emails) and proposes an award. The model transcribes; code checks every number, and each price is marked checked, assumed or blocked. Approvals stay with people. Evaluated with code-checked test sets: 150 of 150 prices right on the demo set, with 0 wrong values shown as checked; on a held-out category it was never tuned on, 20 of 36 read, 16 held back for a person and 0 slipped through; Ask Level answered 30 of 30 hard unscripted questions within the rules. Built for reliability with a second model provider as fallback, a labelled saved fallback in the guided demo, and a daily live check across 105 browser journeys. Demo data is fictional."
     },
     {
       "id": "dipa-rag-vs-finetuning",
