@@ -275,9 +275,15 @@ export default function AiBuilds({ onNavigate }: { onNavigate: (path: string) =>
           ========================================================================= */}
       <div className="w-full mb-10">
         <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-6 pb-3 border-b border-black/[0.08]">
-          <h3 className="font-onest text-xl sm:text-2xl font-bold text-[#121517] tracking-tight">
-            Shipped
-          </h3>
+          <div className="flex items-center gap-2.5">
+            <span className="font-mono text-[11px] font-bold text-[#A8711A] tracking-wider uppercase">
+              SUBSECTION
+            </span>
+            <span aria-hidden="true" className="text-black/25">·</span>
+            <h3 className="font-onest text-xl sm:text-2xl font-bold text-[#121517] tracking-tight">
+              Shipped
+            </h3>
+          </div>
           <p className="font-inter text-xs sm:text-[13px] text-[#7A828A]">
             Live and open to try.
           </p>
