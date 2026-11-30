@@ -270,6 +270,92 @@ export default function AiBuilds({ onNavigate }: { onNavigate: (path: string) =>
       </article>
 
       {/* =========================================================================
+          SHIPPED SUBSECTION: Level (procurement AI project)
+          Copy approved by Deepak on 30 Nov 2026. Measured results only; demo data is fictional.
+          ========================================================================= */}
+      <div className="w-full mb-10">
+        <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-6 pb-3 border-b border-black/[0.08]">
+          <h3 className="font-onest text-xl sm:text-2xl font-bold text-[#121517] tracking-tight">
+            Shipped
+          </h3>
+          <p className="font-inter text-xs sm:text-[13px] text-[#7A828A]">
+            Live and open to try.
+          </p>
+        </div>
+
+        <article className="ai-card p-6 sm:p-7 flex flex-col justify-between" aria-label="Level: a procurement AI project">
+          <div>
+            <div className="flex items-center justify-between gap-2.5 mb-4">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FAF8F5] border border-black/10 font-mono text-[10.5px] font-semibold text-[#121517]">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#8FD44A]" />
+                Live
+              </span>
+              <span className="font-mono text-[10.5px] text-[#7A828A]">
+                Procurement AI project
+              </span>
+            </div>
+
+            <h4 className="font-onest text-[24px] sm:text-[26px] font-extrabold text-[#121517] tracking-tight leading-tight">
+              Level
+            </h4>
+            <p className="font-inter text-[14.5px] font-semibold text-[#121517] mt-1 leading-snug">
+              Messy supplier quotes in, an award you can defend out.
+            </p>
+
+            <p className="font-inter text-[13px] text-[#4A525A] leading-relaxed mt-4 pt-3.5 border-t border-black/[0.06] max-w-3xl">
+              A buyer sends one request and gets back spreadsheets, PDFs, phone photos and one-line emails. Level reads them all,
+              and code checks every number. Each price is marked checked, assumed or blocked, and approvals stay with people.
+            </p>
+
+            <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 mt-4">
+              <li className="p-3 rounded-xl bg-[#FAF8F5] border border-black/[0.06] font-inter text-[12.5px] text-[#4A525A] leading-snug">
+                <strong className="block text-[#121517] font-semibold">150 of 150 prices right</strong>
+                on the demo set, 0 wrong values shown as checked
+              </li>
+              <li className="p-3 rounded-xl bg-[#FAF8F5] border border-black/[0.06] font-inter text-[12.5px] text-[#4A525A] leading-snug">
+                <strong className="block text-[#121517] font-semibold">New category, never tuned on</strong>
+                20 of 36 read, 16 held for a person, 0 slipped through
+              </li>
+              <li className="p-3 rounded-xl bg-[#FAF8F5] border border-black/[0.06] font-inter text-[12.5px] text-[#4A525A] leading-snug">
+                <strong className="block text-[#121517] font-semibold">Ask Level: 30 of 30</strong>
+                hard unscripted questions answered within the rules
+              </li>
+            </ul>
+          </div>
+
+          <div className="mt-5 pt-4 border-t border-black/[0.06] flex flex-wrap items-center justify-between gap-3">
+            <div className="flex flex-wrap items-center gap-3">
+              <GlassButton
+                as="a"
+                href="https://level-by-deepak.vercel.app/app/#demo"
+                target="_blank"
+                rel="noopener noreferrer"
+                variant="dark"
+                size="sm"
+                icon={<ArrowUpRight size={14} />}
+                aria-label="Try Level (opens in a new tab)"
+              >
+                Try Level
+              </GlassButton>
+              <GlassButton
+                as="a"
+                href="https://level-by-deepak.vercel.app/#flow"
+                target="_blank"
+                rel="noopener noreferrer"
+                variant="secondary"
+                size="sm"
+                icon={<ArrowRight size={14} />}
+                aria-label="How Level works (opens in a new tab)"
+              >
+                How it works
+              </GlassButton>
+            </div>
+            <span className="font-inter text-[11.5px] text-[#7A828A]">Demo data is fictional.</span>
+          </div>
+        </article>
+      </div>
+
+      {/* =========================================================================
           2. IN PROGRESS SUBSECTION
           Clearly labelled subsection for exploratory builds and active prototypes.
           ========================================================================= */}
